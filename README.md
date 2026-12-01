@@ -23,7 +23,7 @@ Serial output: sout = Q[3]   (the bit about to be shifted out)
 ![image](https://github.com/lakshika180928/EXP-6--Shift-Register/blob/main/Screenshot%202026-12-01%20184038.png)
 Testbench Program
 ![image](https://github.com/lakshika180928/EXP-6--Shift-Register/blob/main/Screenshot%202026-12-01%20184106.png)
-
+![image](https://github.com/lakshika180928/EXP-6--Shift-Register/blob/main/Screenshot%202026-12-01%20184123.png)
 
 
 ## Operation / Truth Table
